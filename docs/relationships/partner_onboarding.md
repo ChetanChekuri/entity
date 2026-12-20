@@ -24,7 +24,7 @@ Below diagram shows the sequence of integration from pay perspective.
  - Check payment request status : For the partner application to confirm the payment, they need to call the GET payment request with identifier and check the status. This additional call is needed only if the user was redirected for credit card payment, else use the status received from post payment request response.
 
 # 2. Keycloak integration
-Partner application needs to integrate with Keycloak for authenticating BC Registries users onto their application. Please check this [documentation](https://www.keycloak.org/docs/latest/securing_apps/) from keycloak on how this can be done based on the technology they use.
+Partner application needs to integrate with Keycloak for authenticating BC Registries users onto their application. Please check this [documentation](https://www.keycloak.org/securing-apps/overview) from keycloak on how this can be done based on the technology they use.
 Upon successful integration and authentication keycloak would provide access_token and refresh_token. access_token is needed for all API calls to BC Registries system, and refresh_token can be used for refreshing the user session when the access_token is about to expire.
 A new keycloak client specific to the partner will be issued by BC Registries team, which would like below;
 
